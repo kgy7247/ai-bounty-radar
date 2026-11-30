@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:18:52.627Z",
+  "updatedAt": "2026-11-30T08:09:57.728Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -20,7 +20,7 @@
     {
       "title": "Promote Our Web3 Talent Network on X, Telegram or Discord",
       "source": "Gibwork",
-      "rewardText": "225 USDC pool",
+      "rewardText": "220 USDC pool",
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-04.",
       "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
@@ -106,20 +106,20 @@
       "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
     },
     {
-      "title": "[Bounty] [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` bran",
-      "source": "GitHub",
-      "rewardText": "$150 candidate",
-      "action": "PR or issue",
-      "note": "zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4377"
-    },
-    {
       "title": "🪙 [Web3] [Wave 3: 2 × $20 USDC | 3-Year Protocol Trajectory",
       "source": "GitHub",
       "rewardText": "$20 candidate",
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/96"
+    },
+    {
+      "title": "[Bounty] [Wave 3: 2 × $20 USDC | 3-Year Protocol Trajectory & Integrity Dossiers] Human-R",
+      "source": "GitHub",
+      "rewardText": "$20 candidate",
+      "action": "PR or issue",
+      "note": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4374"
     }
   ]
 }
