@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:09:57.728Z",
+  "updatedAt": "2026-12-01T15:59:23.006Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -26,20 +26,12 @@
       "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
     },
     {
-      "title": "Explore Tech Elight, Bring a Project & Help Us Test Our Platform!",
+      "title": "Post Your Subscription Stack, Show What the BASIS Card Returns",
       "source": "Gibwork",
-      "rewardText": "110 USDC pool",
+      "rewardText": "9 USDC pool",
       "action": "Submission",
-      "note": "Social Media; deadline 2026-11-30.",
-      "url": "https://app.gib.work/tasks/0a18a64c-f49f-46d5-8717-d250311c7a3b"
-    },
-    {
-      "title": "Audit Your Own Subscription Stack",
-      "source": "Gibwork",
-      "rewardText": "1 USDC pool",
-      "action": "Submission",
-      "note": "Social Media; deadline 2026-12-11.",
-      "url": "https://app.gib.work/tasks/997af628-bbe3-4c64-9a38-fe4847333d6a"
+      "note": "Social Media; deadline 2026-12-05.",
+      "url": "https://app.gib.work/tasks/9ec4a9be-c029-4ae4-89b9-42a4eb0d9c8a"
     },
     {
       "title": "Syphron Week 2 Challenge: Try it on your exchange and win your share of $50",
@@ -50,12 +42,12 @@
       "url": "https://app.gib.work/tasks/9412b038-ef98-4617-896e-c80ed1586e79"
     },
     {
-      "title": "Write an X post or quote post about oneshot",
+      "title": "Join the Safrochain community call",
       "source": "Gibwork",
-      "rewardText": "10 USDC pool",
+      "rewardText": "5 USDC pool",
       "action": "Submission",
-      "note": "Social Media; deadline 2026-11-30.",
-      "url": "https://app.gib.work/tasks/e6d6b721-cb9a-4d13-a8b1-be888e3ce1de"
+      "note": "Social Media; deadline 2026-12-15.",
+      "url": "https://app.gib.work/tasks/84fded3a-f3b5-48a5-b78b-155b06076c33"
     },
     {
       "title": "[BOUNTY] Add printHaiku() — a beautiful haiku to the console (Reward: $0.00 USDC)",
@@ -114,12 +106,12 @@
       "url": "https://github.com/alfrexo95/bounty-bot/issues/96"
     },
     {
-      "title": "[Bounty] [Wave 3: 2 × $20 USDC | 3-Year Protocol Trajectory & Integrity Dossiers] Human-R",
+      "title": "[Bounty] [150 USDC] Propagate sibling subschema annotations across `allOf` / `oneOf` bran",
       "source": "GitHub",
-      "rewardText": "$20 candidate",
+      "rewardText": "$150 candidate",
       "action": "PR or issue",
       "note": "zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4374"
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4377"
     }
   ]
 }
