@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T21:29:01.778Z",
+  "updatedAt": "2026-12-04T01:01:54.546Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -22,16 +22,24 @@
       "source": "Gibwork",
       "rewardText": "215 USDC pool",
       "action": "Submission",
-      "note": "Social Media; deadline 2026-12-04.",
+      "note": "Social Media; deadline 2026-12-30.",
       "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
     },
     {
       "title": "Post Your Subscription Stack, Show What the BASIS Card Returns",
       "source": "Gibwork",
-      "rewardText": "3 USDC pool",
+      "rewardText": "2 USDC pool",
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-05.",
       "url": "https://app.gib.work/tasks/9ec4a9be-c029-4ae4-89b9-42a4eb0d9c8a"
+    },
+    {
+      "title": "Introduce the BASIS Card: Pick ONE Benefit Worth Applying For",
+      "source": "Gibwork",
+      "rewardText": "1 USDC pool",
+      "action": "Submission",
+      "note": "Social Media; deadline 2026-12-12.",
+      "url": "https://app.gib.work/tasks/61bf7ff7-9817-48f9-9135-14e6ead373fe"
     },
     {
       "title": "Syphron Week 2 Challenge: Try it on your exchange and win your share of $50",
@@ -42,20 +50,20 @@
       "url": "https://app.gib.work/tasks/9412b038-ef98-4617-896e-c80ed1586e79"
     },
     {
-      "title": "[BOUNTY] Add printHaiku() — a beautiful haiku to the console (Reward: $0.00 USDC)",
-      "source": "GitHub",
-      "rewardText": "$0.00 candidate",
-      "action": "PR or issue",
-      "note": "EliCunninghamDev/haiku-core",
-      "url": "https://github.com/EliCunninghamDev/haiku-core/issues/1"
-    },
-    {
       "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
       "source": "GitHub",
       "rewardText": "$25 candidate",
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/85"
+    },
+    {
+      "title": "[BOUNTY] Add printHaiku() — a beautiful haiku to the console (Reward: $0.00 USDC)",
+      "source": "GitHub",
+      "rewardText": "$0.00 candidate",
+      "action": "PR or issue",
+      "note": "EliCunninghamDev/haiku-core",
+      "url": "https://github.com/EliCunninghamDev/haiku-core/issues/1"
     },
     {
       "title": "[Bounty] [Wave 4: 10 × $2.00 USDC | Control-Plane Watch] Open Now (567 Watched Addresses ",
