@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:01:54.546Z",
+  "updatedAt": "2026-12-05T07:38:28.116Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -26,20 +26,12 @@
       "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
     },
     {
-      "title": "Post Your Subscription Stack, Show What the BASIS Card Returns",
+      "title": "Introduce the BASIS Card: Audit Your Own Subscription Stack",
       "source": "Gibwork",
-      "rewardText": "2 USDC pool",
-      "action": "Submission",
-      "note": "Social Media; deadline 2026-12-05.",
-      "url": "https://app.gib.work/tasks/9ec4a9be-c029-4ae4-89b9-42a4eb0d9c8a"
-    },
-    {
-      "title": "Introduce the BASIS Card: Pick ONE Benefit Worth Applying For",
-      "source": "Gibwork",
-      "rewardText": "1 USDC pool",
+      "rewardText": "11 USDC pool",
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-12.",
-      "url": "https://app.gib.work/tasks/61bf7ff7-9817-48f9-9135-14e6ead373fe"
+      "url": "https://app.gib.work/tasks/011cfebe-434b-451c-a479-4b6958a05e03"
     },
     {
       "title": "Syphron Week 2 Challenge: Try it on your exchange and win your share of $50",
@@ -48,6 +40,38 @@
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-05.",
       "url": "https://app.gib.work/tasks/9412b038-ef98-4617-896e-c80ed1586e79"
+    },
+    {
+      "title": "Test SoEarn and share feedback on X",
+      "source": "Gibwork",
+      "rewardText": "10 USDC pool",
+      "action": "Submission",
+      "note": "Social Media; deadline 2026-12-18.",
+      "url": "https://app.gib.work/tasks/b7abb595-b8a5-4cb7-980b-8d024cbe9655"
+    },
+    {
+      "title": "Join Safrochain Community call",
+      "source": "Gibwork",
+      "rewardText": "5 USDC pool",
+      "action": "Submission",
+      "note": "Social Media; deadline 2026-12-18.",
+      "url": "https://app.gib.work/tasks/09ac986c-e1fb-4ecf-bd5e-2d26da8a53a2"
+    },
+    {
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "source": "GitHub",
+      "rewardText": "$25 candidate",
+      "action": "PR or issue",
+      "note": "alfrexo95/bounty-bot",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/87"
+    },
+    {
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "source": "GitHub",
+      "rewardText": "$25 candidate",
+      "action": "PR or issue",
+      "note": "alfrexo95/bounty-bot",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
     },
     {
       "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
@@ -82,20 +106,12 @@
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4381"
     },
     {
-      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "title": "🪙 [Web3] [$25 USDC Bounty] Live Chain-Feed Drift Catch (53 ",
       "source": "GitHub",
       "rewardText": "$25 candidate",
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/87"
-    },
-    {
-      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
-      "source": "GitHub",
-      "rewardText": "$25 candidate",
-      "action": "PR or issue",
-      "note": "alfrexo95/bounty-bot",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/84"
     },
     {
       "title": "🪙 [Web3] [Wave 3: 2 × $20 USDC | 3-Year Protocol Trajectory",
@@ -104,14 +120,6 @@
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/96"
-    },
-    {
-      "title": "[Bounty] [Wave 3: 2 × $20 USDC | 3-Year Protocol Trajectory & Integrity Dossiers] Human-R",
-      "source": "GitHub",
-      "rewardText": "$20 candidate",
-      "action": "PR or issue",
-      "note": "zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4374"
     }
   ]
 }
