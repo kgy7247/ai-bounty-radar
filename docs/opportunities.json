@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:25:46.554Z",
+  "updatedAt": "2026-12-07T07:59:42.966Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -20,7 +20,7 @@
     {
       "title": "Promote Our Web3 Talent Network on X, Telegram or Discord",
       "source": "Gibwork",
-      "rewardText": "215 USDC pool",
+      "rewardText": "200 USDC pool",
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-30.",
       "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
@@ -36,7 +36,7 @@
     {
       "title": "Introduce the BASIS Card: Reset Your Monthly Subscription Bill",
       "source": "Gibwork",
-      "rewardText": "12 USDC pool",
+      "rewardText": "1 USDC pool",
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-10.",
       "url": "https://app.gib.work/tasks/b8253a46-2671-4660-a20d-2b9e0138e3c6"
@@ -50,6 +50,14 @@
       "url": "https://app.gib.work/tasks/b7abb595-b8a5-4cb7-980b-8d024cbe9655"
     },
     {
+      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "source": "GitHub",
+      "rewardText": "Check issue",
+      "action": "PR or issue",
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/3"
+    },
+    {
       "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
       "source": "GitHub",
       "rewardText": "Check issue",
@@ -58,12 +66,20 @@
       "url": "https://github.com/siccfo/sic-escrow/issues/1"
     },
     {
-      "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "title": "[Bounty] Bounty 1 of 3 (task 2): Contract review - 5 USDC",
       "source": "GitHub",
-      "rewardText": "Check issue",
+      "rewardText": "$975 candidate",
       "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/3"
+      "note": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422"
+    },
+    {
+      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "source": "GitHub",
+      "rewardText": "$975 candidate",
+      "action": "PR or issue",
+      "note": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420"
     },
     {
       "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
@@ -82,14 +98,6 @@
       "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
     },
     {
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
-      "source": "GitHub",
-      "rewardText": "Check issue",
-      "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/2"
-    },
-    {
       "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
       "source": "GitHub",
       "rewardText": "$25 candidate",
@@ -98,20 +106,12 @@
       "url": "https://github.com/alfrexo95/bounty-bot/issues/85"
     },
     {
-      "title": "[BOUNTY] Add printHaiku() — a beautiful haiku to the console (Reward: $0.00 USDC)",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
       "source": "GitHub",
-      "rewardText": "$0.00 candidate",
+      "rewardText": "Check issue",
       "action": "PR or issue",
-      "note": "EliCunninghamDev/haiku-core",
-      "url": "https://github.com/EliCunninghamDev/haiku-core/issues/1"
-    },
-    {
-      "title": "[Bounty] [Wave 4: 10 × $2.00 USDC | Control-Plane Watch] Open Now (567 Watched Addresses ",
-      "source": "GitHub",
-      "rewardText": "$2.00 candidate",
-      "action": "PR or issue",
-      "note": "zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4380"
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2"
     }
   ]
 }
