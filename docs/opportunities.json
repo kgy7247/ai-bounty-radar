@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:12:33.828Z",
+  "updatedAt": "2026-12-10T14:24:12.202Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -20,18 +20,18 @@
     {
       "title": "Promote Our Web3 Talent Network on X, Telegram or Discord",
       "source": "Gibwork",
-      "rewardText": "195 USDC pool",
+      "rewardText": "185 USDC pool",
       "action": "Submission",
       "note": "Social Media; deadline 2026-12-30.",
       "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
     },
     {
-      "title": "What You'd Tell Your Week-One Self Pick ONE of 50 Themes",
+      "title": "A New Reason to Think Long Term: RT + Add Your Take",
       "source": "Gibwork",
       "rewardText": "1 USDC pool",
       "action": "Submission",
-      "note": "Social Media; deadline 2026-12-12.",
-      "url": "https://app.gib.work/tasks/e3453ce7-0760-4733-a679-c045c7314462"
+      "note": "Social Media; deadline 2026-12-16.",
+      "url": "https://app.gib.work/tasks/3ff01b81-0602-4949-9935-edcf6c172bf4"
     },
     {
       "title": "Test SoEarn and share feedback on X",
@@ -50,20 +50,20 @@
       "url": "https://app.gib.work/tasks/26b6a167-4a24-483f-b298-f7c83f00fd82"
     },
     {
-      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
-      "source": "GitHub",
-      "rewardText": "Check issue",
-      "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/1"
-    },
-    {
       "title": "Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
       "source": "GitHub",
       "rewardText": "Check issue",
       "action": "PR or issue",
       "note": "siccfo/sic-escrow",
       "url": "https://github.com/siccfo/sic-escrow/issues/3"
+    },
+    {
+      "title": "Bounty 1 of 3 (task 2): Contract review - 5 USDC",
+      "source": "GitHub",
+      "rewardText": "Check issue",
+      "action": "PR or issue",
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/1"
     },
     {
       "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
@@ -82,6 +82,22 @@
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4422"
     },
     {
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "source": "GitHub",
+      "rewardText": "Check issue",
+      "action": "PR or issue",
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2"
+    },
+    {
+      "title": "[Bounty] [Wave 4: 24 × $1.00 USDC | Observed Catalogue] Batch 1 Open Now (12 Slots · Ethe",
+      "source": "GitHub",
+      "rewardText": "$1.00 candidate",
+      "action": "PR or issue",
+      "note": "zhangjiayang6835-cyber/bounty-plaza",
+      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4381"
+    },
+    {
       "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
       "source": "GitHub",
       "rewardText": "$25 candidate",
@@ -96,22 +112,6 @@
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
-    },
-    {
-      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
-      "source": "GitHub",
-      "rewardText": "$25 candidate",
-      "action": "PR or issue",
-      "note": "alfrexo95/bounty-bot",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/85"
-    },
-    {
-      "title": "[Bounty] [Wave 4: 24 × $1.00 USDC | Observed Catalogue] Batch 1 Open Now (12 Slots · Ethe",
-      "source": "GitHub",
-      "rewardText": "$1.00 candidate",
-      "action": "PR or issue",
-      "note": "zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4381"
     }
   ]
 }
