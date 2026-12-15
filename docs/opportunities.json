@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:57:18.448Z",
+  "updatedAt": "2026-12-15T19:29:42.209Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -18,28 +18,52 @@
       "url": "https://github.com/ubounty-app/ubounty-demo/issues/9"
     },
     {
-      "title": "Promote Our Web3 Talent Network on X, Telegram or Discord",
-      "source": "Gibwork",
-      "rewardText": "185 USDC pool",
-      "action": "Submission",
-      "note": "Social Media; deadline 2026-12-30.",
-      "url": "https://app.gib.work/tasks/65dd4064-eb40-4713-b631-db49062663e0"
-    },
-    {
-      "title": "Test SoEarn and share feedback on X",
-      "source": "Gibwork",
-      "rewardText": "10 USDC pool",
-      "action": "Submission",
-      "note": "Social Media; deadline 2026-12-18.",
-      "url": "https://app.gib.work/tasks/b7abb595-b8a5-4cb7-980b-8d024cbe9655"
-    },
-    {
-      "title": "Use the faucet and post a genuine X reply bounty",
+      "title": "How You'd Show BASIS to a Newcomer Pick ONE of 50 Themes",
       "source": "Gibwork",
       "rewardText": "5 USDC pool",
       "action": "Submission",
-      "note": "Social Media; deadline 2026-12-23.",
-      "url": "https://app.gib.work/tasks/26b6a167-4a24-483f-b298-f7c83f00fd82"
+      "note": "Task; deadline 2026-12-20.",
+      "url": "https://app.gib.work/tasks/b5bbe292-80a0-4cf6-acb2-f306952c80a7"
+    },
+    {
+      "title": "Gibwork Launch Day UX Bug Hunt",
+      "source": "Gibwork",
+      "rewardText": "100 USDC pool",
+      "action": "Submission",
+      "note": "Task; deadline 2027-01-01.",
+      "url": "https://app.gib.work/tasks/0ca0bb53-fc14-4c0b-9d64-e9990671631a"
+    },
+    {
+      "title": "Bounty: Feedback on the Application Process",
+      "source": "Gibwork",
+      "rewardText": "73 USDC pool",
+      "action": "Submission",
+      "note": "Task; deadline 2026-12-28.",
+      "url": "https://app.gib.work/tasks/64e72f75-23af-4a09-871e-d41ccd18e441"
+    },
+    {
+      "title": "Test Edit Submission bounty",
+      "source": "Gibwork",
+      "rewardText": "13 USDC pool",
+      "action": "Submission",
+      "note": "Task; deadline 2026-12-29.",
+      "url": "https://app.gib.work/tasks/b8475eec-bd7f-4c03-bcc7-1b472d40b449"
+    },
+    {
+      "title": "Get a free verified badge on SoEarn",
+      "source": "Gibwork",
+      "rewardText": "6 USDC pool",
+      "action": "Submission",
+      "note": "Social Media; deadline 2026-12-16.",
+      "url": "https://app.gib.work/tasks/a9ae2a47-54eb-4227-9422-1baac280e028"
+    },
+    {
+      "title": "Sign up on Raenest",
+      "source": "Gibwork",
+      "rewardText": "5 USDC pool",
+      "action": "Submission",
+      "note": "Task; deadline 2026-12-17.",
+      "url": "https://app.gib.work/tasks/b5af735f-8beb-4372-80e8-abafddccb5bb"
     },
     {
       "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
