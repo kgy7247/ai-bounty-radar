@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T19:29:42.209Z",
+  "updatedAt": "2026-12-16T11:43:09.238Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -48,14 +48,6 @@
       "action": "Submission",
       "note": "Task; deadline 2026-12-29.",
       "url": "https://app.gib.work/tasks/b8475eec-bd7f-4c03-bcc7-1b472d40b449"
-    },
-    {
-      "title": "Get a free verified badge on SoEarn",
-      "source": "Gibwork",
-      "rewardText": "6 USDC pool",
-      "action": "Submission",
-      "note": "Social Media; deadline 2026-12-16.",
-      "url": "https://app.gib.work/tasks/a9ae2a47-54eb-4227-9422-1baac280e028"
     },
     {
       "title": "Sign up on Raenest",
@@ -122,12 +114,12 @@
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432"
     },
     {
-      "title": "[Bounty] Bounty 3 of 3 (task 4): Agent quickstart - 5 USDC",
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
       "source": "GitHub",
-      "rewardText": "$975 candidate",
+      "rewardText": "Check issue",
       "action": "PR or issue",
-      "note": "zhangjiayang6835-cyber/bounty-plaza",
-      "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4420"
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2"
     }
   ]
 }
