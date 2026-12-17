@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T11:43:09.238Z",
+  "updatedAt": "2026-12-17T05:46:08.317Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -18,12 +18,12 @@
       "url": "https://github.com/ubounty-app/ubounty-demo/issues/9"
     },
     {
-      "title": "How You'd Show BASIS to a Newcomer Pick ONE of 50 Themes",
+      "title": "What You See Now in BASIS Pick ONE of 50 Themes",
       "source": "Gibwork",
-      "rewardText": "5 USDC pool",
+      "rewardText": "21 USDC pool",
       "action": "Submission",
-      "note": "Task; deadline 2026-12-20.",
-      "url": "https://app.gib.work/tasks/b5bbe292-80a0-4cf6-acb2-f306952c80a7"
+      "note": "Task; deadline 2026-12-31.",
+      "url": "https://app.gib.work/tasks/411d4a4c-0992-4775-98f6-c2239a1fc01f"
     },
     {
       "title": "Gibwork Launch Day UX Bug Hunt",
@@ -36,7 +36,7 @@
     {
       "title": "Bounty: Feedback on the Application Process",
       "source": "Gibwork",
-      "rewardText": "73 USDC pool",
+      "rewardText": "68.65 USDC pool",
       "action": "Submission",
       "note": "Task; deadline 2026-12-28.",
       "url": "https://app.gib.work/tasks/64e72f75-23af-4a09-871e-d41ccd18e441"
@@ -44,7 +44,7 @@
     {
       "title": "Test Edit Submission bounty",
       "source": "Gibwork",
-      "rewardText": "13 USDC pool",
+      "rewardText": "12 USDC pool",
       "action": "Submission",
       "note": "Task; deadline 2026-12-29.",
       "url": "https://app.gib.work/tasks/b8475eec-bd7f-4c03-bcc7-1b472d40b449"
@@ -82,20 +82,20 @@
       "url": "https://github.com/siccfo/sic-escrow/issues/1"
     },
     {
-      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
-      "source": "GitHub",
-      "rewardText": "Check issue",
-      "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/26"
-    },
-    {
       "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
       "source": "GitHub",
       "rewardText": "Check issue",
       "action": "PR or issue",
       "note": "siccfo/sic-escrow",
       "url": "https://github.com/siccfo/sic-escrow/issues/25"
+    },
+    {
+      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
+      "source": "GitHub",
+      "rewardText": "Check issue",
+      "action": "PR or issue",
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/26"
     },
     {
       "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
@@ -114,12 +114,12 @@
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4432"
     },
     {
-      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
       "source": "GitHub",
-      "rewardText": "Check issue",
+      "rewardText": "$25 candidate",
       "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/2"
+      "note": "alfrexo95/bounty-bot",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/87"
     }
   ]
 }
