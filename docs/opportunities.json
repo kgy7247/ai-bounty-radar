@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:03:30.845Z",
+  "updatedAt": "2026-12-20T04:53:44.649Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -50,6 +50,14 @@
       "url": "https://app.gib.work/tasks/0ca0bb53-fc14-4c0b-9d64-e9990671631a"
     },
     {
+      "title": "X Creator Outreach",
+      "source": "Gibwork",
+      "rewardText": "53.45 USDC pool",
+      "action": "Submission",
+      "note": "Task; deadline 2027-01-02.",
+      "url": "https://app.gib.work/tasks/cf568217-502f-4a00-84e5-adca6e557c82"
+    },
+    {
       "title": "Bounty W1-1 (15 USDC): Read-only SIC task board",
       "source": "GitHub",
       "rewardText": "Check issue",
@@ -74,22 +82,6 @@
       "url": "https://github.com/siccfo/sic-escrow/issues/1"
     },
     {
-      "title": "Bounty W1-3 (15 USDC): v0.4 Base Sepolia deploy and test report (DRAFT, testnet only)",
-      "source": "GitHub",
-      "rewardText": "Check issue",
-      "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/26"
-    },
-    {
-      "title": "Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, finalize)",
-      "source": "GitHub",
-      "rewardText": "Check issue",
-      "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/25"
-    },
-    {
       "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
       "source": "GitHub",
       "rewardText": "$925 candidate",
@@ -112,6 +104,22 @@
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/87"
+    },
+    {
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "source": "GitHub",
+      "rewardText": "$25 candidate",
+      "action": "PR or issue",
+      "note": "alfrexo95/bounty-bot",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
+    },
+    {
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "source": "GitHub",
+      "rewardText": "$25 candidate",
+      "action": "PR or issue",
+      "note": "alfrexo95/bounty-bot",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/85"
     }
   ]
 }
