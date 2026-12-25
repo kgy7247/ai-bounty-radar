@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:58:02.534Z",
+  "updatedAt": "2026-12-25T05:54:23.396Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -20,7 +20,7 @@
     {
       "title": "Web3 Project Outreach via DM",
       "source": "Gibwork",
-      "rewardText": "214.75 USDC pool",
+      "rewardText": "203.15 USDC pool",
       "action": "Submission",
       "note": "Task; deadline 2027-01-31.",
       "url": "https://app.gib.work/tasks/85c41faf-3fdf-4b64-951f-fa57dd694b10"
@@ -36,7 +36,7 @@
     {
       "title": "X Creator Outreach",
       "source": "Gibwork",
-      "rewardText": "3.7 USDC pool",
+      "rewardText": "1.7 USDC pool",
       "action": "Submission",
       "note": "Task; deadline 2027-01-02.",
       "url": "https://app.gib.work/tasks/cf568217-502f-4a00-84e5-adca6e557c82"
@@ -74,6 +74,14 @@
       "url": "https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4433"
     },
     {
+      "title": "Bounty 2 of 3 (task 3): SDK and MCP server - 5 USDC",
+      "source": "GitHub",
+      "rewardText": "Check issue",
+      "action": "PR or issue",
+      "note": "siccfo/sic-escrow",
+      "url": "https://github.com/siccfo/sic-escrow/issues/2"
+    },
+    {
       "title": "[Bounty] Bounty W1-2 (10 USDC): Autonomous agent demo (post, assign, submit, accept, fina",
       "source": "GitHub",
       "rewardText": "$925 candidate",
@@ -96,14 +104,6 @@
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
-    },
-    {
-      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
-      "source": "GitHub",
-      "rewardText": "$25 candidate",
-      "action": "PR or issue",
-      "note": "alfrexo95/bounty-bot",
-      "url": "https://github.com/alfrexo95/bounty-bot/issues/85"
     }
   ]
 }
