@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T06:11:05.829Z",
+  "updatedAt": "2027-01-01T06:45:27.341Z",
   "opportunities": [
     {
       "title": "Virtuals referral",
@@ -58,14 +58,6 @@
       "url": "https://github.com/siccfo/sic-escrow/issues/1"
     },
     {
-      "title": "Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popular agent framework",
-      "source": "GitHub",
-      "rewardText": "Check issue",
-      "action": "PR or issue",
-      "note": "siccfo/sic-escrow",
-      "url": "https://github.com/siccfo/sic-escrow/issues/111"
-    },
-    {
       "title": "[Bounty] Bounty W1-1 (15 USDC): Read-only SIC task board",
       "source": "GitHub",
       "rewardText": "$925 candidate",
@@ -104,6 +96,14 @@
       "action": "PR or issue",
       "note": "alfrexo95/bounty-bot",
       "url": "https://github.com/alfrexo95/bounty-bot/issues/86"
+    },
+    {
+      "title": "🪙 [Web3] [$25 USDC Bounty] Chain-Feed Control-Plane Mismatc",
+      "source": "GitHub",
+      "rewardText": "$25 candidate",
+      "action": "PR or issue",
+      "note": "alfrexo95/bounty-bot",
+      "url": "https://github.com/alfrexo95/bounty-bot/issues/85"
     }
   ]
 }
